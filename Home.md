@@ -12,4 +12,4 @@
 1. **Technical Writing Services** [Link](https://github.com/im4nust/Documentation_management/wiki/Technical-Documentation)
 2. **Data Analysis Services** [Link](https://github.com/im4nust/Documentation_management/wiki/Data-Analysis)
 3. **Workflow Automation** [Link](https://github.com/im4nust/Documentation_management/wiki/Flows)
-4. **Management Consulting**
+4. **Management Consulting** [Link](https://github.com/im4nust/Documentation_management/wiki/consulting)
