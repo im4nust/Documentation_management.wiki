@@ -6,7 +6,7 @@
 **Presentazione dei servizi offerti**
 1. **[Servizi di Technical Writing](https://github.com/im4nust/Documentation_management/wiki/Documentazione-tecnica)**
 2. **[Servizi di Data Analysis](https://github.com/im4nust/Documentation_management/wiki/analisi-dei-dati)**   
-3. **Automazione dei Flussi**
+3. **[Automazione dei Flussi](https://github.com/im4nust/Documentation_management/wiki/flussi-automatici)**
 4. **[Consulenza Manageriale](https://github.com/im4nust/Documentation_management/wiki/consulenza)**
    
 ### English Language
