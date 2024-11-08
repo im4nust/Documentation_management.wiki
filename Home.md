@@ -10,6 +10,6 @@
 ### English Language
 **Overview of the services offered**
 1. **Technical Writing Services** [Link](https://github.com/im4nust/Documentation_management/wiki/Technical-Documentation)
-2. **Data Analysis Services**
+2. **Data Analysis Services** [Link](https://github.com/im4nust/Documentation_management/wiki/Data-Analysis)
 3. **Workflow Automation**
 4. **Management Consulting**
