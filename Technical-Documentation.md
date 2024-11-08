@@ -1,4 +1,4 @@
-# Technical Documentation and Manual Services
+# Technical Documentation Services
 
 ## Who I Am
 
