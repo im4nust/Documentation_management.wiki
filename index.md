@@ -1,41 +1,39 @@
 ## Welcome to my services
 
 ### Lingua Italiana
-1. **Introduzione**
-   - Presentazione dei servizi offerti
-2. **Servizi di Technical Writing**
+**Presentazione dei servizi offerti**
+1. **Servizi di Technical Writing**
    - Descrizione dei servizi
    - Tipologie di documentazione
    - Vantaggi del technical writing
-3. **Servizi di Data Analysis**
+2. **Servizi di Data Analysis**
    - Descrizione dei servizi
    - Strumenti e metodologie utilizzate
    - Applicazioni pratiche dell'analisi dei dati
-4. **Automazione dei Flussi**
+3. **Automazione dei Flussi**
    - Introduzione all'automazione
    - Tecnologie utilizzate
    - Benefici dell'automazione dei processi
-5. **Consulenza Manageriale**
+4. **Consulenza Manageriale**
    - Aree di consulenza offerte
    - Approccio e metodologia
    - Risultati attesi
 
 ### English Language
-1. **Introduction**
-   - Overview of the services offered
-2. **Technical Writing Services**
+**Overview of the services offered**
+1. **Technical Writing Services**
    - Description of services
    - Types of documentation
    - Benefits of technical writing
-3. **Data Analysis Services**
+2. **Data Analysis Services**
    - Description of services
    - Tools and methodologies used
    - Practical applications of data analysis
-4. **Workflow Automation**
+3. **Workflow Automation**
    - Introduction to automation
    - Technologies used
    - Benefits of process automation
-5. **Management Consulting**
+4. **Management Consulting**
    - Areas of consulting offered
    - Approach and methodology
    - Expected outcomes
