@@ -40,7 +40,7 @@
 
 ---
 
-### Sezioni Descritte
+### ulteriori dettagli | further details
 
 #### Servizi di redazione documentazione tecnica / Technical Writing Services
 
