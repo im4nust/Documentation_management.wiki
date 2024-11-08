@@ -7,7 +7,7 @@ Sono un freelance specializzato nella **redazione di documentazione tecnica** pe
 ## Servizi Offerti
 
 ### 1. Documentazione Tecnica
-[maggiori dettagli](https://github.com/im4nust/Documentation_management/wiki/Technical-Documentation)
+[maggiori dettagli](https://github.com/im4nust/Documentation_management/wiki/Technical-Docs)
 
 Redazione e revisione di documentazione tecnica dettagliata e conforme agli standard del settore. Mi occupo di:
 - **Manuali d'uso** per software e hardware
