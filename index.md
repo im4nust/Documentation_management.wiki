@@ -1,18 +1,4 @@
-## Welcome to my services
 
-### Lingua Italiana
-**Presentazione dei servizi offerti**
-1. **Servizi di Technical Writing** [Link](https://github.com/im4nust/Documentation_management/wiki)
-2. **Servizi di Data Analysis**   
-3. **Automazione dei Flussi**
-4. **Consulenza Manageriale**
-   
-### English Language
-**Overview of the services offered**
-1. **Technical Writing Services** [Link](https://github.com/im4nust/Documentation_management/wiki)
-2. **Data Analysis Services**
-3. **Workflow Automation**
-4. **Management Consulting**
 
 ### ulteriori dettagli | further details
 
