@@ -2,43 +2,17 @@
 
 ### Lingua Italiana
 **Presentazione dei servizi offerti**
-1. **Servizi di Technical Writing**
-   - Descrizione dei servizi
-   - Tipologie di documentazione
-   - Vantaggi del technical writing
-2. **Servizi di Data Analysis**
-   - Descrizione dei servizi
-   - Strumenti e metodologie utilizzate
-   - Applicazioni pratiche dell'analisi dei dati
+1. **Servizi di Technical Writing** [Link](https://github.com/im4nust/Documentation_management/wiki)
+2. **Servizi di Data Analysis**   
 3. **Automazione dei Flussi**
-   - Introduzione all'automazione
-   - Tecnologie utilizzate
-   - Benefici dell'automazione dei processi
 4. **Consulenza Manageriale**
-   - Aree di consulenza offerte
-   - Approccio e metodologia
-   - Risultati attesi
-
+   
 ### English Language
 **Overview of the services offered**
-1. **Technical Writing Services**
-   - Description of services
-   - Types of documentation
-   - Benefits of technical writing
+1. **Technical Writing Services** [Link](https://github.com/im4nust/Documentation_management/wiki)
 2. **Data Analysis Services**
-   - Description of services
-   - Tools and methodologies used
-   - Practical applications of data analysis
 3. **Workflow Automation**
-   - Introduction to automation
-   - Technologies used
-   - Benefits of process automation
 4. **Management Consulting**
-   - Areas of consulting offered
-   - Approach and methodology
-   - Expected outcomes
-
----
 
 ### ulteriori dettagli | further details
 
